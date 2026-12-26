@@ -7,6 +7,9 @@ per generation at the table: every list gives the same number of cards, and a sh
 `Serien Jg. 1995-99` has the children's TV somebody born in those years could watch in Germany, for the mode Theme Songs
 (Themensongs). See [below](#which-shows-are-on-a-list) for how a show gets on it.
 
+`Serien Allgemeinwissen` has the 150 series everybody in Germany should know, whatever their age: 100 series and 50
+children's shows, chosen by a [score](#how-well-known-is-a-show).
+
 **In the app:** Songlisten → Jahrgangslisten laden. Later, "Listen von GitHub aktualisieren" fetches the changes.
 
 **Changing them:** every CSV in `lists/` is a list, named after its file. The columns are `Artist;Title;Year;Genre;ISRC`;
@@ -38,3 +41,26 @@ Not when a show was made counts, but when it ran on German TV: *Digimon* is from
 
 This is an estimate of who *could* have seen a show, not a survey of who did. The weights are judgment calls. The shows
 were collected for children born from 1995 on, so the lists for 1980-84 and 1985-89 lack some of their favourites.
+
+## How well known is a show
+
+`Serien Allgemeinwissen` is the top of a ranking of 948 shows. The whole ranking with every number is in
+[`data/serien-bekanntheit.csv`](data/serien-bekanntheit.csv) (as of December 2026). Each show gets 0 to 100 points:
+
+| Weight | What | Source |
+|---|---|---|
+| 40 % | **Do people in Germany look it up?** Views of its article in the German Wikipedia: seven months between 2017 and 2026, without the best and the worst, so one new season does not decide it | [Wikimedia dumps](https://dumps.wikimedia.org/other/pageview_complete/) |
+| 25 % | **How long could people see it?** Years on German TV, with the channel counted by its reach as [above](#which-shows-are-on-a-list), plus weeks in the German Netflix top 10 since July 2021 (13 weeks = one year) | [fernsehserien.de](https://www.fernsehserien.de), [Netflix](https://www.netflix.com/tudum/top10) |
+| 15 % | **Is it known at all?** Number of IMDb votes, compared only with shows of the same decade and the same origin (German or not) | [IMDb](https://developer.imdb.com/non-commercial-datasets/) |
+| 20 % | **Is it worth watching?** IMDb rating, 6 = no points, 9 = all | IMDb |
+
+- **TV counts less for newer shows**, down to half for those from 2015 on, because people stream them.
+- **Children's shows are ranked among themselves.** Adults hardly look them up, so *Die Biene Maja* would lose to every
+  crime series. Where a book or franchise has its own article (*Pippi Langstrumpf*, *Pokémon*), the more visited one counts.
+- **Only series and children's programmes.** No quiz, casting, reality, talk or news shows.
+- **How sure is a place on the list?** `Stabilität %` says how often a show stays on it when all four weights are changed
+  at random by up to half, 1000 times. 84 of the 150 always stay. Around 50 % means it could as well have missed the list.
+
+What the numbers cannot see: Netflix and other streaming before July 2021, streaming services without published charts,
+and part of the TV schedules before 2001. The German Wikipedia is also read in Austria and Switzerland. The weights, the
+cut at 100 + 50 and the sorting into children's shows are judgment calls.
