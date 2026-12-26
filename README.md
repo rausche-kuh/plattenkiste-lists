@@ -14,9 +14,11 @@ of the same shows.
 **In the app:** Songlisten → Jahrgangslisten laden. Later, "Listen von GitHub aktualisieren" fetches the changes.
 
 **Changing them:** every CSV in `lists/` is a list, named after its file. The columns are `Artist;Title;Year;Genre;ISRC`;
-the last two may stay empty. A list of shows has `Show,Also known as,Year,Genre` instead (other names separated by ` / `;
-the year is the one it first aired anywhere). `URL` and `Youtube-Title` say which version of the theme song is meant; the
-app ignores them.
+the last two may stay empty. The ISRC says which recording is meant (not a remix or a live version, for example). Without
+one, or without that recording in the library, the app goes by artist and title. A list of shows has
+`Show,Also known as,Year,Genre` instead (other names separated by ` / `; the year is the one it first aired anywhere).
+`URL` and `Youtube-Title` say which version of the theme song is meant; the app ignores them. `ISRC` is only filled in where
+that same version has been released.
 
 ## Which songs are on a list
 
