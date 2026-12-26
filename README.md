@@ -7,7 +7,8 @@ per generation at the table: every list gives the same number of cards, and a sh
 `Serien Jg. 1995-99` has the children's TV somebody born in those years could watch in Germany, for the mode Theme Songs
 (Themensongs). See [below](#which-shows-are-on-a-list) for how a show gets on it.
 
-**In the app:** Songlisten → Jahrgangslisten laden. Later, "Listen von GitHub aktualisieren" fetches the changes.
+**In the app:** Songlisten → Listen hinzufügen → Plattenkiste → Laden. The song lists are then in the group Plattenkiste,
+the lists of shows in Serien-Intros. Later, "Aktualisieren" under Songlisten fetches the changes.
 
 **Changing them:** every CSV in `lists/` is a list, named after its file. The columns are `Artist;Title;Year;Genre;ISRC`;
 the last two may stay empty. A list of shows has `Show,Also known as,Year,Genre` instead (other names separated by ` / `;
