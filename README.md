@@ -34,5 +34,7 @@ Not when a show was made counts, but when it ran on German TV: *Digimon* is from
   a game with more than one of them still deals it once.
 - **Well-known shows go first**, and a list ends at 110.
 
+`Serien für Kenner` has the shows that made it on none of these lists: little known, mostly on pay TV, or too recent.
+
 This is an estimate of who *could* have seen a show, not a survey of who did. The weights are judgment calls. The shows
 were collected for children born from 1995 on, so the lists for 1980-84 and 1985-89 lack some of their favourites.
