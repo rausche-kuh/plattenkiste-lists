@@ -17,8 +17,23 @@ the last two may stay empty. A list of shows has `Show,Also known as,Year,Genre`
 the year is the one it first aired anywhere). `URL` and `Youtube-Title` say which version of the theme song is meant; the
 app ignores them.
 
-Most songs and years come from [songseeker-hitster-playlists](https://github.com/andygruber/songseeker-hitster-playlists)
-(MIT, see `THIRD-PARTY.txt`).
+## Which songs are on a list
+
+The lists are our own selection, made from open data (CC0) and then edited by hand:
+
+- **Candidates** are songs in [Wikidata](https://www.wikidata.org) that have an article in the German Wikipedia.
+- **How well known a song is in Germany** is estimated from how often that article is read (60 hours spread over January to
+  November 2026, from the [public page view dumps](https://dumps.wikimedia.org/other/pageviews/)), and a little from how
+  many other languages have one. The best known go first, and every list has 120 songs. Songs from 2025 and 2026 count half,
+  because new songs are looked up more.
+- **At least a third** of every list is by artists from Germany, Austria or Switzerland, or sung in German. At most three
+  songs per main artist and four Eurovision entries.
+- **By hand:** a song many have recorded is on the list in the version people here know best (*Tainted Love* by Soft Cell).
+  Classical works, folk songs, Christmas songs and a few unsuitable titles are left out.
+- **The year** is the one that version first came out, on an album or as a single. It was checked against the singles in
+  [MusicBrainz](https://musicbrainz.org).
+
+Which songs are well known is an estimate. Wrong years and missing songs are welcome as an issue.
 
 ## Which shows are on a list
 
