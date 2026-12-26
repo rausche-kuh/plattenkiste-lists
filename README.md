@@ -44,8 +44,7 @@ were collected for children born from 1995 on, so the lists for 1980-84 and 1985
 
 ## How well known is a show
 
-`Serien Allgemeinwissen` is the top of a ranking of 948 shows. The whole ranking with every number is in
-[`data/serien-bekanntheit.csv`](data/serien-bekanntheit.csv) (as of December 2026). Each show gets 0 to 100 points:
+`Serien Allgemeinwissen` is the top of a ranking of 948 shows, as of December 2026. Each show gets 0 to 100 points:
 
 | Weight | What | Source |
 |---|---|---|
@@ -58,8 +57,8 @@ were collected for children born from 1995 on, so the lists for 1980-84 and 1985
 - **Children's shows are ranked among themselves.** Adults hardly look them up, so *Die Biene Maja* would lose to every
   crime series. Where a book or franchise has its own article (*Pippi Langstrumpf*, *Pokémon*), the more visited one counts.
 - **Only series and children's programmes.** No quiz, casting, reality, talk or news shows.
-- **How sure is a place on the list?** `Stabilität %` says how often a show stays on it when all four weights are changed
-  at random by up to half, 1000 times. 84 of the 150 always stay. Around 50 % means it could as well have missed the list.
+- **How sure is a place on the list?** With all four weights changed at random by up to half, 1000 times, 84 of the 150
+  always stay on it, and on average 138 do. The last places could as well have gone to somebody else.
 
 What the numbers cannot see: Netflix and other streaming before July 2021, streaming services without published charts,
 and part of the TV schedules before 2001. The German Wikipedia is also read in Austria and Switzerland. The weights, the
