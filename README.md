@@ -7,8 +7,9 @@ per generation at the table: every list gives the same number of cards, and a sh
 `Serien Jg. 1995-99` has the children's TV somebody born in those years could watch in Germany, for the mode Theme Songs
 (Themensongs). See [below](#which-shows-are-on-a-list) for how a show gets on it.
 
-`Serien Allgemeinwissen` has the 150 series everybody in Germany should know, whatever their age: 100 series and 50
-children's shows, chosen by a [score](#how-well-known-is-a-show).
+`Serien Allgemeinwissen` has 206 shows everybody in Germany should know, whatever their age: 135 series and 71
+children's shows, chosen by a [score](#how-well-known-is-a-show). 14 more rows are [other intros](#several-intros-of-one-show)
+of the same shows.
 
 **In the app:** Songlisten → Jahrgangslisten laden. Later, "Listen von GitHub aktualisieren" fetches the changes.
 
@@ -57,9 +58,27 @@ were collected for children born from 1995 on, so the lists for 1980-84 and 1985
 - **Children's shows are ranked among themselves.** Adults hardly look them up, so *Die Biene Maja* would lose to every
   crime series. Where a book or franchise has its own article (*Pippi Langstrumpf*, *Pokémon*), the more visited one counts.
 - **Only series and children's programmes.** No quiz, casting, reality, talk or news shows.
-- **How sure is a place on the list?** With all four weights changed at random by up to half, 1000 times, 84 of the 150
-  always stay on it, and on average 138 do. The last places could as well have gone to somebody else.
+- **The first 100 series and 50 children's shows are on the list by their score alone.** With all four weights changed at
+  random by up to half, 1000 times, 84 of these 150 always stay among them, and on average 138 do.
+- **The next ones also have to be known at the table**, not only well rated: series down to place 160 with at least 50 of
+  100 points for TV and Netflix, children's shows down to place 73. Corrected by hand: *Mr. Bean*, *Der Tatortreiniger*,
+  *Twin Peaks*, *M\*A\*S\*H* and *Narcos* are on it all the same; *Weissensee*, *Star Wars Rebels* and *Adventure Time* are not.
 
 What the numbers cannot see: Netflix and other streaming before July 2021, streaming services without published charts,
 and part of the TV schedules before 2001. The German Wikipedia is also read in Austria and Switzerland. The weights, the
-cut at 100 + 50 and the sorting into children's shows are judgment calls.
+cuts and the sorting into children's shows are judgment calls.
+
+## Several intros of one show
+
+Some shows had more than one theme song. Each gets its own row, at most three per show, and only if it is another song, not
+a new recording of the same one:
+
+```
+Pokémon,Pocket Monsters,1997,Kids
+Pokémon – Johto,Pokémon / Pocket Monsters,1997,Kids
+```
+
+- The title of the file has to be the whole name, `Pokémon – Johto`. Without that file the row plays the usual intro.
+- The plain name belongs under `Also known as`, so that whoever types "Pokémon" is right.
+- Not in brackets: the app ignores them, and `Pokémon (Johto)` would be the same show as `Pokémon`.
+- The year is the one the show first aired, not the one of the intro.
